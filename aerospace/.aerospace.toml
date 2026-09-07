@@ -154,6 +154,10 @@ gaps.outer.right =      4
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-workspace-to-monitor
     alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
+    # 切换到前一个 / 后一个工作区（根据工作区名称/数字顺序轮转）
+    alt-left = 'workspace prev'
+    alt-right = 'workspace next'
+
     # See: https://nikitabobko.github.io/AeroSpace/commands#mode
     alt-shift-semicolon = 'mode service'
 
